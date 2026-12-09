@@ -3,7 +3,7 @@
 **Effective date:** December 9, 2026
 
 This privacy policy explains how the Android app **Thin Veil AR™** (package `com.thinveil.ar`),
-developed by **We Rise Technologies** ("we", "us"), handles your information.
+developed by **NightHawkX Technologies** ("we", "us"), handles your information.
 
 **The short version:** Thin Veil AR™ does not collect, store on our servers, share or sell any
 personal information. The game has no internet access of its own. Everything the camera and
