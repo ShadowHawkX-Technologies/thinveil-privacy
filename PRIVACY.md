@@ -73,4 +73,4 @@ If the app changes in a way that affects your privacy, we will update this page 
 effective date before the change is released.
 
 ## Contact
-Questions about this policy: [nighthawkxtechno@gmail.com](mailto:nighthawkxtechno@gmail.com)
+Questions about this policy: [shadowhawkxtech@gmail.com](mailto:shadowhawkxtech@gmail.com)
